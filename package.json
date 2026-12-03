@@ -1,6 +1,6 @@
 {
 	"name": "@shootpub/activitypub-types",
-	"version": "3.2.0",
+	"version": "3.2.1",
 	"description": "ActivityPub types with guards and FEP-2277 support",
 	"keywords": [
 		"activitypub",
